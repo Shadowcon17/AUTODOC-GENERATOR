@@ -1,0 +1,22 @@
+﻿[96mapp/api/generate/pdf/route.ts[0m:[93m30[0m:[93m33[0m - [91merror[0m[90m TS2345: [0mArgument of type 'Buffer<ArrayBufferLike>' is not assignable to parameter of type 'BodyInit | null | undefined'.
+  Type 'Buffer<ArrayBufferLike>' is missing the following properties from type 'URLSearchParams': size, append, delete, get, and 2 more.
+
+[7m30[0m         return new NextResponse(pdfBuffer, {
+[7m  [0m [91m                                ~~~~~~~~~[0m
+
+[96mapp/dashboard/page.tsx[0m:[93m39[0m:[93m9[0m - [91merror[0m[90m TS7034: [0mVariable 'repositories' implicitly has type 'any[]' in some locations where its type cannot be determined.
+
+[7m39[0m     let repositories = [];
+[7m  [0m [91m        ~~~~~~~~~~~~[0m
+
+[96mapp/dashboard/page.tsx[0m:[93m88[0m:[93m26[0m - [91merror[0m[90m TS7005: [0mVariable 'repositories' implicitly has an 'any[]' type.
+
+[7m88[0m                         {repositories.map((repo) => (
+[7m  [0m [91m                         ~~~~~~~~~~~~[0m
+
+
+Found 3 errors in 2 files.
+
+Errors  Files
+     1  app/api/generate/pdf/route.ts[90m:30[0m
+     2  app/dashboard/page.tsx[90m:39[0m
